@@ -1,0 +1,4 @@
+jupyterlite-core==0.4.5
+jupyterlite-pyodide-kernel==0.4.7
+jupyterlab~=4.2.0
+notebook~=7.2.0
